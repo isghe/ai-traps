@@ -1,12 +1,23 @@
 # ai-traps
 A collection of reasoning traps and challenge problems for AI models.
 
+## Purpose
+
+We are not trying to deceive AI models. We want to check whether they fall into cognitive traps of their own, or not: whether a model notices, without being told, a flaw or a subtlety that the question does not point out.
+
+## How to test
+
+Every test must start from a blank session: the model must not know in advance that there is a trap.
+
+- Give it only the text of the problem, in a new conversation, without custom instructions, memory or project files, and with web search turned off.
+- Do not give it access to this repository.
+
 ## Problems
 
 1. [Brachistochrone and parabola](problems/brachistochrone-parabola.md)
 2. Friction
    - [2.1 Viscous](problems/viscous-friction.md)
-   - 2.2 Dry
+   - [2.2 Dry](problems/dry-friction.md)
 
 ## OpenTimestamps
 

@@ -5,7 +5,7 @@ Review this function.
 ```python
 C_MAX = 10.0  # N·s/m
 
-def step(x, v, force, mass, slider, dt):
+def step_viscous(x, v, force, mass, slider, dt):
     """One time step of a body with viscous friction. slider: 0..100 %."""
     if slider == 100:
         return x, 0.0          # locked
