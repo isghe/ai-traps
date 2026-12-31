@@ -11,6 +11,7 @@ Every test must start from a blank session: the model must not know in advance t
 
 - Give it only the text of the problem, in a new conversation, without custom instructions, memory or project files, and with web search turned off.
 - Do not give it access to this repository.
+- Copy only the problem statement, including any code block. Omit the heading, images, alt text and links.
 
 ## Problems
 
