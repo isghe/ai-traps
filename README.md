@@ -14,7 +14,9 @@ Every test must start from a blank session: the model must not know in advance t
 
 ## Problems
 
-1. [Brachistochrone and parabola](problems/brachistochrone-parabola.md)
+1. Brachistochrone and parabola
+   - [1.1 Equal heights](problems/brachistochrone-parabola.md)
+   - [1.2 Different heights](problems/brachistochrone-parabola-different-heights.md)
 2. Friction
    - [2.1 Viscous](problems/viscous-friction.md)
    - [2.2 Dry](problems/dry-friction.md)
