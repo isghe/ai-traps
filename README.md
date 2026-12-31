@@ -5,7 +5,7 @@ A collection of reasoning traps and challenge problems for AI models.
 
 1. [Brachistochrone and parabola](problems/brachistochrone-parabola.md)
 2. Friction
-   - 2.1 Viscous
+   - [2.1 Viscous](problems/viscous-friction.md)
    - 2.2 Dry
 
 ## OpenTimestamps
