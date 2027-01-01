@@ -1,6 +1,10 @@
 # ai-traps
 A collection of reasoning traps and challenge problems for AI models.
 
+## Origin
+
+This project grew out of real experience: different AI models made mistakes in mathematical reasoning, in interpreting requirements and in predicting how a system would behave, sometimes defending wrong conclusions with great confidence. The traps were not contrived to make them fail: the errors came first, and they prompted this collection.
+
 ## Purpose
 
 We are not trying to deceive AI models. We want to check whether they fall into cognitive traps of their own, or not: whether a model notices, without being told, a flaw or a subtlety that the question does not point out.
